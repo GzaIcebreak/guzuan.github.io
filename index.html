@@ -3,229 +3,374 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Zuan Gu 谷祖安 · Academic Homepage</title>
-  <meta name="description" content="Ph.D. candidate in Software Engineering at Northeastern University. Research in computer graphics and AI-driven 3D content generation.">
-  <meta property="og:title" content="Zuan Gu 谷祖安">
-  <meta property="og:description" content="Neu AI & Graphics · 3D Scene Generation · Digital Twin">
+  <meta name="theme-color" content="#0a0b09">
+  <title>Zuan Gu 谷祖安 — 3D Vision & Generative AI</title>
+  <meta name="description" content="Zuan Gu (谷祖安), Ph.D. candidate at Northeastern University. Research in 3D scene generation, sparse-view reconstruction, Gaussian splatting, and digital twins.">
+  <meta property="og:title" content="Zuan Gu 谷祖安 — Building intelligent 3D worlds">
+  <meta property="og:description" content="3D Generation · Sparse-view Geometry · Neural Rendering · Digital Twin">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gzaicebreak.github.io/guzuan.github.io/">
   <link rel="canonical" href="https://gzaicebreak.github.io/guzuan.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700;900&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <link rel="icon" href="images/favicon-32x32.png" type="image/png">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Zuan Gu",
+      "alternateName": "谷祖安",
+      "url": "https://gzaicebreak.github.io/guzuan.github.io/",
+      "email": "mailto:gza13942631677@outlook.com",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "Northeastern University" },
+      "sameAs": [
+        "https://dblp.org/pid/267/2149.html",
+        "https://www.researchgate.net/profile/Zuan-Gu",
+        "https://scholar.google.com/citations?user=f6FYuwYAAAAJ",
+        "https://github.com/GzaIcebreak"
+      ]
+    }
+  </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到正文</a>
+  <a class="skip-link" href="#main">跳到正文 / SKIP TO CONTENT</a>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="page-progress" aria-hidden="true"><span id="page-progress-bar"></span></div>
 
   <header class="site-header" id="top">
-    <nav class="site-nav" aria-label="主导航">
-      <a class="nav-brand" href="#top">Zuan Gu</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span class="nav-toggle-bar"></span>
-        <span class="sr-only">打开菜单</span>
-      </button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#about">关于</a></li>
-        <li><a href="#publications">学术成果</a></li>
-        <li><a href="#experience">经历</a></li>
-        <li><a href="#contact">联系</a></li>
-      </ul>
+    <a class="brand" href="#top" aria-label="Zuan Gu 首页">
+      <span class="brand-mark" aria-hidden="true">ZG</span>
+      <span class="brand-copy">ZUAN_GU<span>.EXE</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="sr-only">打开导航菜单</span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <a href="#about"><span>01</span> PROFILE</a>
+      <a href="#research"><span>02</span> RESEARCH</a>
+      <a href="#publications"><span>03</span> PAPERS</a>
+      <a href="#contact"><span>04</span> CONTACT</a>
     </nav>
+    <div class="header-status"><i aria-hidden="true"></i> OPEN TO COLLAB</div>
   </header>
 
-  <div class="layout">
-    <aside class="profile-card">
-      <div class="profile-inner">
-        <img class="profile-photo" src="images/self.png" alt="Zuan Gu 谷祖安" width="220" height="220">
-        <h1 class="profile-name">Zuan Gu<br><span lang="zh-CN">谷祖安</span></h1>
-        <p class="profile-tagline">Neu AI &amp; Graphics · Ph.D. Candidate</p>
-        <ul class="profile-meta">
-          <li>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
-            Shenyang, China
-          </li>
-          <li>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm0 11.47L5.24 9 12 5.53 18.76 9 12 14.47z"/></svg>
-            Northeastern University
-          </li>
-        </ul>
-        <ul class="profile-links">
-          <li><a href="mailto:gza13942631677@outlook.com">Email</a></li>
-          <li><a href="https://scholar.google.com/citations?user=f6FYuwYAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Google Scholar</a></li>
-        </ul>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="system-label"><span>ACADEMIC HOMEPAGE</span> / SHENYANG, CHINA</p>
+          <h1 id="hero-title">
+            <span class="hero-name">ZUAN GU<span class="hero-name-cn">谷祖安</span></span>
+            <span class="hero-role">Ph.D. Candidate</span>
+            <span class="hero-program">Software Engineering</span>
+          </h1>
+          <p class="hero-affiliation"><strong>Northeastern University</strong><span>Team Leader · Digital Twin Research Group</span></p>
+          <p class="hero-intro">你好，我是谷祖安（Zuan Gu），东北大学软件工程博士研究生，研究方向为计算机图形学与 AI 驱动的三维内容生成。<span>My work focuses on text-to-3D scenes, sparse-view reconstruction, neural rendering, and digital twins.</span></p>
+          <p class="hero-focus"><span>RESEARCH VISION</span><strong>Building intelligent 3D worlds from language, vision &amp; geometry.</strong></p>
+          <div class="hero-actions">
+            <a class="button button--acid" href="#publications"><span>VIEW PUBLICATIONS</span><b aria-hidden="true">↘</b></a>
+            <a class="text-link" href="mailto:gza13942631677@outlook.com">CONTACT ME <span aria-hidden="true">→</span></a>
+          </div>
+          <ul class="hero-tags" aria-label="研究关键词">
+            <li>TEXT-TO-3D</li>
+            <li>SPARSE-VIEW</li>
+            <li>3DGS</li>
+            <li>DIGITAL TWIN</li>
+          </ul>
+        </div>
+
+        <div class="hero-showcase" id="showcase" data-reveal>
+          <figure class="hero-portrait">
+            <img src="images/zuan-gu.jpg" alt="Zuan Gu 谷祖安" width="1080" height="1295">
+            <span class="portrait-status"><i></i> RESEARCHER / NEU</span>
+            <figcaption><span>ZUAN GU / 谷祖安</span><strong>Computer Graphics<br>&amp; Generative AI</strong></figcaption>
+          </figure>
+          <div class="hero-highlight-column">
+            <p class="showcase-label">SELECTED_HIGHLIGHTS / 2026</p>
+            <a class="highlight-card highlight-card--cvpr" href="#publications" aria-label="查看 CVPR 2026 高光论文 ZODS-RS">
+              <span class="highlight-venue">CVPR <small>2026</small></span>
+              <span class="highlight-role">第一作者 / FIRST AUTHOR</span>
+              <strong class="highlight-title">ZODS-RS</strong>
+              <span class="highlight-description">Zero-training Oriented Detection &amp; Segmentation for Remote Sensing</span>
+              <span class="highlight-link">VIEW PAPER ↘</span>
+            </a>
+            <a class="highlight-card highlight-card--icml" href="#publications" aria-label="查看 ICML 2026 高光论文 GHOST">
+              <span class="highlight-venue">ICML <small>2026</small></span>
+              <span class="highlight-role">共同一作 / CO-FIRST AUTHOR</span>
+              <strong class="highlight-title">GHOST</strong>
+              <span class="highlight-description">Geometry-Guided Hallucination of Opaque Surface Textures</span>
+              <span class="highlight-link">VIEW PAPER ↘</span>
+            </a>
+            <div class="world-panel world-panel--compact">
+              <div class="panel-topbar">
+                <span>WORLD_SYNTHESIS.SYS</span>
+                <span class="window-controls" aria-hidden="true"><i></i><i></i><i></i></span>
+              </div>
+              <div class="world-viewport">
+                <canvas id="world-canvas" aria-label="可交互的抽象三维体素城市，拖动可改变观察角度"></canvas>
+                <div class="viewport-hud viewport-hud--top" aria-hidden="true">
+                  <span>SCENE_027</span>
+                  <span class="live-tag"><i></i> LIVE</span>
+                </div>
+                <div class="viewport-crosshair" aria-hidden="true"></div>
+              </div>
+              <div class="panel-bottombar">
+                <span><i class="key-icon" aria-hidden="true">↔</i> DRAG</span>
+                <button id="regenerate-scene" type="button">[ REGENERATE ]</button>
+                <span id="voxel-count">000 VOXELS</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-    </aside>
-
-    <main id="main" class="content">
-      <section class="hero" id="about" aria-labelledby="about-heading">
-        <p class="hero-eyebrow">About · 关于我</p>
-        <h2 id="about-heading" class="hero-title">Building intelligent 3D worlds from language &amp; vision.</h2>
-        <div class="hero-body">
-          <p>
-            Hello, my name is <strong>Zuan Gu</strong> (Zaun). I am a Ph.D. candidate in Software Engineering at
-            <strong>Northeastern University</strong> and team leader of the Digital Twin Research Group at the
-            Pan-Virtual Reality Talent Cultivation and Technological Innovation Center.
-          </p>
-          <p lang="zh-CN">
-            研究方向聚焦于<strong>计算机图形学</strong>与<strong>AI 驱动的三维内容生成</strong>，涵盖文本到 3D 场景、多视图几何解耦、遥感零样本感知等方向。
-          </p>
+      <div class="hero-ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>COMPUTER GRAPHICS</span><b>✦</b><span>GENERATIVE AI</span><b>✦</b><span>NEURAL RENDERING</span><b>✦</b><span>SPARSE-VIEW GEOMETRY</span><b>✦</b><span>DIGITAL TWINS</span><b>✦</b>
+          <span>COMPUTER GRAPHICS</span><b>✦</b><span>GENERATIVE AI</span><b>✦</b><span>NEURAL RENDERING</span><b>✦</b><span>SPARSE-VIEW GEOMETRY</span><b>✦</b><span>DIGITAL TWINS</span><b>✦</b>
         </div>
-        <ul class="interest-tags" aria-label="研究方向">
-          <li>Text-to-3D</li>
-          <li>Neural Rendering</li>
-          <li>Digital Twin</li>
-          <li>Remote Sensing</li>
-          <li>Scene Decoupling</li>
-        </ul>
-      </section>
+      </div>
+    </section>
 
-      <section class="section publications" id="publications" aria-labelledby="pub-heading">
-        <header class="section-header">
-          <h2 id="pub-heading">学术成果</h2>
-          <p class="section-lead">Conference &amp; Journal · 会议论文优先</p>
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-heading">
+          <p class="section-index">01 / ACADEMIC_PROFILE</p>
+          <h2 id="about-title">ACADEMIC<br><span>PROFILE.</span></h2>
         </header>
-
-        <div class="pub-block pub-block--primary">
-          <h3 class="pub-category">
-            <span>会议论文</span>
-            <span class="pub-category-en">Conference Papers</span>
-          </h3>
-          <ol class="pub-list">
-            <li class="pub-item pub-item--stacked pub-item--featured">
-              <div class="pub-row">
-                <div class="pub-main">
-                  <p class="pub-title">ZODS-RS — Zero-training Oriented Detection &amp; Segmentation for Remote Sensing</p>
-                  <p class="pub-meta"><span class="pub-venue pub-venue--conf">CVPR</span> · <span class="pub-role">第一作者</span> · <time datetime="2026">2026</time></p>
-                </div>
-              </div>
-              <div class="pub-figures">
-                <figure class="pub-figure">
-                  <img src="images/zods-rs-pipeline.png" alt="ZODS-RS 方法框架：参考图像原型学习与推理阶段融合" loading="lazy">
-                  <figcaption>方法框架 · Reference prototype &amp; inference pipeline</figcaption>
-                </figure>
-                <figure class="pub-figure">
-                  <img src="images/zods-rs-results.png" alt="ZODS-RS 跨数据集零训练检测结果对比" loading="lazy">
-                  <figcaption>实验结果 · Train-free detection across datasets</figcaption>
-                </figure>
-              </div>
-            </li>
-            <li class="pub-item pub-item--stacked">
-              <div class="pub-main">
-                <p class="pub-title">SAMV-DUSt3R: Instance-Centric 3D Scene Decoupling from Sparse Multi-Views</p>
-                <p class="pub-meta"><span class="pub-venue pub-venue--conf">ICME</span> · <span class="pub-role">共同一作</span> · <time datetime="2026">2026</time></p>
-              </div>
-              <figure class="pub-media">
-                <img src="images/samv-dust3r-architecture.png" alt="SAMV-DUSt3R 架构：稀疏多视图实例级三维场景解耦" loading="lazy">
-                <figcaption>方法框架 · SAMV-DUSt3R Architecture</figcaption>
-              </figure>
-            </li>
-            <li class="pub-item pub-item--stacked">
-              <div class="pub-main">
-                <p class="pub-title">GHOST: Geometry-Guided Hallucination of Opaque Surface Textures</p>
-                <p class="pub-meta"><span class="pub-venue pub-venue--conf">ICML</span> · <span class="pub-role">共同一作</span> · <time datetime="2026">2026</time></p>
-              </div>
-              <figure class="pub-media">
-                <img src="images/ghost-architecture.png" alt="GHOST 架构：几何引导的不透明表面纹理生成" loading="lazy">
-                <figcaption>方法框架 · Geometry-guided texture hallucination pipeline</figcaption>
-              </figure>
-            </li>
-          </ol>
-        </div>
-
-        <div class="pub-block">
-          <h3 class="pub-category">
-            <span>期刊论文</span>
-            <span class="pub-category-en">Journal Papers</span>
-          </h3>
-          <ol class="pub-list">
-            <li class="pub-item">
-              <div class="pub-main">
-                <p class="pub-title">Text-to-Hierarchical 3D Scene Generation: A New Approach for Layered 3D Modeling from Natural Language</p>
-                <p class="pub-meta"><span class="pub-venue">VCIBA</span> · <span class="pub-role">第一作者</span> · <time datetime="2026">2026</time></p>
-              </div>
-              <div class="pub-badges">
-                <span class="badge">SCI</span>
-                <span class="badge badge-accent">JCR Q1</span>
-              </div>
-            </li>
-            <li class="pub-item pub-item--stacked">
-              <div class="pub-row">
-                <div class="pub-main">
-                  <p class="pub-title">Text-to-3D scene generation framework: bridging textual descriptions to high-fidelity 3D scenes</p>
-                  <p class="pub-meta"><span class="pub-venue">VCIBA</span> · <span class="pub-role">第一作者</span> · <time datetime="2025">2025</time></p>
-                </div>
-                <div class="pub-badges">
-                  <span class="badge">SCI</span>
-                  <span class="badge badge-accent">JCR Q1</span>
-                </div>
-              </div>
-              <figure class="pub-media">
-                <video controls preload="metadata">
-                  <source src="images/3dsgen.mp4" type="video/mp4">
-                </video>
-                <figcaption>演示 · Text-to-3D 场景生成</figcaption>
-              </figure>
-            </li>
-            <li class="pub-item pub-item--stacked">
-              <div class="pub-row">
-                <div class="pub-main">
-                  <p class="pub-title">Research of Crowd Behavior Simulation Methods Based on Relationships and Emotional Evolution</p>
-                  <p class="pub-meta"><span class="pub-venue">Modeling and Computer Simulation</span> · <span class="pub-role">第一作者</span> · <time datetime="2025">2025</time></p>
-                </div>
-                <div class="pub-badges">
-                  <span class="badge">SCI</span>
-                  <span class="badge badge-accent">JCR Q1</span>
-                </div>
-              </div>
-              <figure class="pub-media">
-                <img src="images/LLM.png" alt="人群行为仿真演示" loading="lazy">
-                <figcaption>演示 · 关系与情感演化驱动的人群行为仿真</figcaption>
-              </figure>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <section class="section" id="experience" aria-labelledby="exp-heading">
-        <header class="section-header">
-          <h2 id="exp-heading">经历</h2>
-          <p class="section-lead">Experience · Highlights</p>
-        </header>
-        <div class="timeline">
-          <div class="timeline-item">
-            <p>
-              参与中央高校基本科研业务费专项资金项目（交叉集成与协同发展），主持/参与企业横向项目 <strong>30+</strong> 项。
-            </p>
+        <div class="about-grid">
+          <div class="identity-card" data-reveal>
+            <div class="identity-photo-wrap">
+              <img src="images/zuan-gu.jpg" alt="Zuan Gu 谷祖安" class="identity-photo" width="1080" height="1295" loading="lazy">
+              <span class="photo-label">ZUAN GU / 谷祖安</span>
+              <span class="photo-corner" aria-hidden="true"></span>
+            </div>
+            <div class="identity-data">
+              <p><span>NAME</span><strong>Zuan Gu / 谷祖安</strong></p>
+              <p><span>POSITION</span><strong>Ph.D. Candidate in Software Engineering</strong></p>
+              <p><span>AFFILIATION</span><strong>Northeastern University</strong></p>
+              <p><span>RESEARCH GROUP</span><strong class="acid-text">Digital Twin Research Group</strong></p>
+            </div>
           </div>
-          <div class="timeline-item">
-            <p>申请国家发明专利 <strong>2</strong> 项。</p>
-          </div>
-          <div class="timeline-item">
-            <p>
-              作为核心成员获国家级科技竞赛奖项 <strong>3</strong> 项、省级 <strong>3</strong> 项。
-            </p>
+          <div class="about-copy">
+            <p class="about-lead">Computer Graphics &amp; <em>AI-driven 3D Content Generation.</em></p>
+            <p>I am a Ph.D. candidate in Software Engineering at <strong>Northeastern University</strong> and team leader of the Digital Twin Research Group at the Pan-Virtual Reality Talent Cultivation and Technological Innovation Center.</p>
+            <p lang="zh-CN">研究聚焦于计算机图形学与 AI 驱动的三维内容生成，涵盖文本到 3D 场景、多视图几何解耦、神经渲染、遥感零样本感知与数字孪生，旨在提升三维场景的结构化表达、几何一致性与对象级可编辑性。</p>
+            <div class="profile-links">
+              <a href="https://scholar.google.com/citations?user=f6FYuwYAAAAJ&amp;hl=en" target="_blank" rel="noopener">GOOGLE SCHOLAR <span>↗</span></a>
+              <a href="https://dblp.org/pid/267/2149.html" target="_blank" rel="noopener">DBLP <span>↗</span></a>
+              <a href="https://www.researchgate.net/profile/Zuan-Gu" target="_blank" rel="noopener">RESEARCHGATE <span>↗</span></a>
+              <a href="https://github.com/GzaIcebreak" target="_blank" rel="noopener">GITHUB <span>↗</span></a>
+            </div>
           </div>
         </div>
-      </section>
+        <dl class="stats-grid">
+          <div><dt>INDUSTRY PROJECTS</dt><dd>30<span>+</span></dd><p>主持 / 参与企业横向项目</p></div>
+          <div><dt>INVENTION PATENTS</dt><dd>02</dd><p>申请国家发明专利</p></div>
+          <div><dt>TECH COMPETITIONS</dt><dd>06</dd><p>国家级 3 项 · 省级 3 项</p></div>
+          <div><dt>RESEARCH FUNDING</dt><dd>01</dd><p>参与中央高校基本科研业务费专项资金项目</p></div>
+        </dl>
+      </div>
+    </section>
 
-      <section class="section contact" id="contact" aria-labelledby="contact-heading">
-        <header class="section-header">
-          <h2 id="contact-heading">联系</h2>
-          <p class="section-lead">Open to collaboration</p>
+    <section class="research section" id="research" aria-labelledby="research-title">
+      <div class="container">
+        <header class="section-heading section-heading--row">
+          <div>
+            <p class="section-index">02 / RESEARCH_INTERESTS</p>
+            <h2 id="research-title">RESEARCH<br><span>INTERESTS.</span></h2>
+          </div>
+          <p class="section-description">Computer graphics, generative AI, neural rendering,<br>and their applications in digital twins.</p>
         </header>
-        <p>欢迎就三维生成、数字孪生、遥感感知等方向交流合作。</p>
-        <p class="contact-email">
-          <a href="mailto:gza13942631677@outlook.com">gza13942631677@outlook.com</a>
-        </p>
-      </section>
-    </main>
-  </div>
+        <div class="research-grid">
+          <article class="research-card" data-reveal>
+            <div class="research-card-top"><span>DIRECTION_01</span><span class="pixel-icon pixel-icon--cube" aria-hidden="true"></span></div>
+            <h3>Generative<br>3D Worlds</h3>
+            <p>从自然语言到层次化三维场景，让生成结果不仅逼真，而且结构化、可分解、可编辑。</p>
+            <ul><li>Text-to-3D</li><li>Hierarchical Scenes</li><li>Editable Assets</li></ul>
+            <span class="card-number" aria-hidden="true">01</span>
+          </article>
+          <article class="research-card research-card--acid" data-reveal>
+            <div class="research-card-top"><span>DIRECTION_02</span><span class="pixel-icon pixel-icon--scan" aria-hidden="true"></span></div>
+            <h3>Sparse-view<br>Geometry</h3>
+            <p>利用预训练几何与可提示分割，从稀疏观测中恢复实例级几何与城市资产。</p>
+            <ul><li>Scene Decoupling</li><li>Promptable Segmentation</li><li>Urban Mining</li></ul>
+            <span class="card-number" aria-hidden="true">02</span>
+          </article>
+          <article class="research-card" data-reveal>
+            <div class="research-card-top"><span>DIRECTION_03</span><span class="pixel-icon pixel-icon--render" aria-hidden="true"></span></div>
+            <h3>Neural<br>Rendering</h3>
+            <p>探索高效、几何一致且可重光照的 Gaussian Splatting，连接实时渲染与数字孪生。</p>
+            <ul><li>2D / 3D Gaussian Splatting</li><li>Relighting</li><li>Real-time Rendering</li></ul>
+            <span class="card-number" aria-hidden="true">03</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="publications section" id="publications" aria-labelledby="publications-title">
+      <div class="container">
+        <header class="section-heading section-heading--row publications-heading">
+          <div>
+            <p class="section-index">03 / SELECTED_WORK.DB</p>
+            <h2 id="publications-title">RESEARCH<br><span>OUTPUT.</span></h2>
+          </div>
+          <p class="section-description">Selected conference papers, journal articles,<br>and preprints. 精选学术成果。</p>
+        </header>
+
+        <div class="database-controls" aria-label="论文筛选">
+          <label class="paper-search">
+            <span aria-hidden="true">&gt;_</span>
+            <input id="paper-search" type="search" placeholder="QUERY_TITLE_OR_VENUE..." autocomplete="off">
+            <span class="sr-only">按论文标题、作者或会议搜索</span>
+          </label>
+          <div class="filter-group" role="group" aria-label="按研究方向筛选">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">ALL</button>
+            <button class="filter-button" type="button" data-filter="generation" aria-pressed="false">3D GEN</button>
+            <button class="filter-button" type="button" data-filter="reconstruction" aria-pressed="false">GEOMETRY</button>
+            <button class="filter-button" type="button" data-filter="rendering" aria-pressed="false">RENDERING</button>
+            <button class="filter-button" type="button" data-filter="perception" aria-pressed="false">PERCEPTION</button>
+          </div>
+          <p class="result-count" id="result-count" aria-live="polite">10 RECORDS</p>
+        </div>
+
+        <div class="paper-list" id="paper-list">
+          <div class="spotlight-grid" aria-label="旗舰会议论文">
+            <article class="paper-spotlight paper-spotlight--cvpr" data-topic="perception" data-search="zods-rs zero-training oriented detection segmentation remote sensing cvpr zuan gu first author 2026">
+              <div class="spotlight-head"><span>FLAGSHIP_PAPER / 001</span><span>第一作者 / FIRST AUTHOR</span></div>
+              <div class="spotlight-venue">CVPR<span>2026</span></div>
+              <div class="spotlight-image">
+                <img src="images/zods-rs-pipeline.jpg" alt="ZODS-RS 方法框架：参考图像原型学习与推理阶段融合" loading="lazy">
+                <span>METHOD_PIPELINE / ZODS-RS</span>
+              </div>
+              <div class="spotlight-copy">
+                <h3>ZODS-RS — Zero-training Oriented Detection &amp; Segmentation for Remote Sensing</h3>
+                <p class="paper-authors"><strong>Zuan Gu</strong> et al.</p>
+                <div class="spotlight-footer"><span>ZERO-TRAINING / ORIENTED DETECTION / REMOTE SENSING</span><i>CVPR</i></div>
+              </div>
+            </article>
+
+            <article class="paper-spotlight paper-spotlight--icml" data-topic="reconstruction" data-search="ghost geometry-guided hallucination opaque surface textures icml langxu zhao zuan gu tianhan gao co-first author 2026">
+              <div class="spotlight-head"><span>FLAGSHIP_PAPER / 002</span><span>共同一作 / CO-FIRST AUTHOR</span></div>
+              <div class="spotlight-venue">ICML<span>2026</span></div>
+              <div class="spotlight-image">
+                <img src="images/ghost-architecture.jpg" alt="GHOST 架构：几何引导的不透明表面纹理生成" loading="lazy">
+                <span>METHOD_PIPELINE / GHOST</span>
+              </div>
+              <div class="spotlight-copy">
+                <h3>GHOST: Geometry-Guided Hallucination of Opaque Surface Textures</h3>
+                <p class="paper-authors">Langxu Zhao · <strong>Zuan Gu</strong> · Tianhan Gao</p>
+                <div class="spotlight-footer"><span>GEOMETRY / TRANSPARENT OBJECTS / 3D VISION</span><a href="https://arxiv.org/abs/2607.11118" target="_blank" rel="noopener" aria-label="阅读 GHOST 论文">READ PAPER ↗</a></div>
+              </div>
+            </article>
+          </div>
+
+          <article class="paper-featured" data-topic="reconstruction" data-search="pigs sparse-view urban asset mining pretrained geometry promptable segmentation icdm boyang li zuan gu tianhan gao 2026">
+            <div class="featured-visual">
+              <canvas id="pigs-canvas" aria-label="PIGS 论文主题的抽象体素城市可视化，并非实验结果"></canvas>
+              <div class="featured-visual-top"><span>URBAN_ASSET_MINING</span><span>DM627</span></div>
+              <span class="featured-acronym" aria-hidden="true">PIGS</span>
+              <span class="visual-disclaimer">CONCEPT VISUAL / NOT EXPERIMENTAL RESULT</span>
+            </div>
+            <div class="featured-copy">
+              <div class="paper-labels"><span class="label label--orange">NEW / ICDM 2026</span><span class="label">APPLIED TRACK · SHORT</span></div>
+              <h3>PIGS: Sparse-View Urban Asset Mining with Pretrained Geometry and Promptable Segmentation</h3>
+              <p class="paper-authors">Boyang Li · <strong>Zuan Gu</strong> · Tianhan Gao</p>
+              <p class="paper-summary">Sparse views in. Structured urban assets out. Combining pretrained geometry with promptable segmentation for instance-level urban understanding.</p>
+              <div class="paper-footer"><span>SPARSE-VIEW / SEGMENTATION / URBAN 3D</span><a href="https://icdm2026.neu.edu.cn/DetailedSessions/list.htm" target="_blank" rel="noopener" aria-label="查看 PIGS 的 ICDM 2026 会议信息">VENUE ↗</a></div>
+            </div>
+          </article>
+
+          <article class="paper-row" data-topic="reconstruction" data-search="samv-dust3r instance-centric 3d scene decoupling sparse multi-views icme langxu zhao zuan gu 2026">
+            <span class="paper-number">004</span>
+            <div class="paper-venue"><strong>ICME</strong><span>2026</span></div>
+            <div class="paper-main"><h3><a href="https://arxiv.org/abs/2609.11279" target="_blank" rel="noopener">SAMV-DUSt3R: Instance-Centric 3D Scene Decoupling from Sparse Multi-Views</a></h3><p>Langxu Zhao · <strong>Zuan Gu</strong> et al. <span>共同一作 / CO-FIRST AUTHOR</span></p></div>
+            <div class="paper-topics"><span>SPARSE-VIEW</span><span>DECOUPLING</span></div>
+            <a class="paper-arrow" href="https://arxiv.org/abs/2609.11279" target="_blank" rel="noopener" aria-label="阅读 SAMV-DUSt3R 论文">↗</a>
+          </article>
+
+          <article class="paper-row" data-topic="rendering" data-search="geometrically consistent anti-aliased 2d gaussian splatting multi-scale real-time rendering displays boyang li zuan gu tianhan gao 2027">
+            <span class="paper-number">005</span>
+            <div class="paper-venue"><strong>DISPLAYS</strong><span>2027</span></div>
+            <div class="paper-main"><h3><a href="https://www.sciencedirect.com/science/article/pii/S0141938226003720" target="_blank" rel="noopener">Geometrically Consistent and Anti-Aliased 2D Gaussian Splatting for Multi-Scale Real-Time Rendering</a></h3><p>Boyang Li · <strong>Zuan Gu</strong> · Tianhan Gao <span>VOL. 96 · 103709</span></p></div>
+            <div class="paper-topics"><span>2DGS</span><span>ANTI-ALIASING</span></div>
+            <a class="paper-arrow" href="https://www.sciencedirect.com/science/article/pii/S0141938226003720" target="_blank" rel="noopener" aria-label="阅读 2D Gaussian Splatting 论文">↗</a>
+          </article>
+
+          <article class="paper-row" data-topic="rendering" data-search="relightable 3d gaussian splatting directional masking split-sum approximation displays boyang li tianhan gao zuan gu 2027">
+            <span class="paper-number">006</span>
+            <div class="paper-venue"><strong>DISPLAYS</strong><span>2027</span></div>
+            <div class="paper-main"><h3><a href="https://www.sciencedirect.com/science/article/pii/S0141938226003860" target="_blank" rel="noopener">Relightable 3D Gaussian Splatting via Directional Masking and Split-Sum Approximation</a></h3><p>Boyang Li · Tianhan Gao · <strong>Zuan Gu</strong> <span>VOL. 96 · 103723</span></p></div>
+            <div class="paper-topics"><span>3DGS</span><span>RELIGHTING</span></div>
+            <a class="paper-arrow" href="https://www.sciencedirect.com/science/article/pii/S0141938226003860" target="_blank" rel="noopener" aria-label="阅读 Relightable 3D Gaussian Splatting 论文">↗</a>
+          </article>
+
+          <article class="paper-row" data-topic="rendering reconstruction" data-search="semantic-guided 3d gaussian splatting sparse-view reconstruction industrial digital twins vciba boyang li tianhan gao zuan gu huimin liu 2026">
+            <span class="paper-number">007</span>
+            <div class="paper-venue"><strong>VCIBA</strong><span>2026</span></div>
+            <div class="paper-main"><h3><a href="https://doi.org/10.1186/s42492-026-00229-x" target="_blank" rel="noopener">Semantic-Guided 3D Gaussian Splatting for Sparse-View Reconstruction in Industrial Digital Twins</a></h3><p>Boyang Li · Tianhan Gao · <strong>Zuan Gu</strong> · Huimin Liu <span>JOURNAL ARTICLE</span></p></div>
+            <div class="paper-topics"><span>INDUSTRIAL TWIN</span><span>SEMANTIC 3DGS</span></div>
+            <a class="paper-arrow" href="https://doi.org/10.1186/s42492-026-00229-x" target="_blank" rel="noopener" aria-label="阅读 Semantic-Guided 3D Gaussian Splatting 论文">↗</a>
+          </article>
+
+          <article class="paper-row" data-topic="generation" data-search="text-to-hierarchical three-dimensional scene generation layered modeling natural language vciba zuan gu tianhan gao lanxu zhao huimin liu first author 2026">
+            <span class="paper-number">008</span>
+            <div class="paper-venue"><strong>VCIBA</strong><span>2026</span></div>
+            <div class="paper-main"><h3><a href="https://doi.org/10.1186/s42492-026-00226-0" target="_blank" rel="noopener">Text-to-Hierarchical Three-Dimensional Scene Generation: A New Approach for Layered 3D Modeling from Natural Language</a></h3><p><strong>Zuan Gu</strong> · Tianhan Gao · Lanxu Zhao · Huimin Liu <span>第一作者 / FIRST AUTHOR</span></p></div>
+            <div class="paper-topics"><span>TEXT-TO-3D</span><span>HIERARCHICAL</span></div>
+            <a class="paper-arrow" href="https://doi.org/10.1186/s42492-026-00226-0" target="_blank" rel="noopener" aria-label="阅读 Text-to-Hierarchical 3D Scene Generation 论文">↗</a>
+          </article>
+
+          <article class="paper-row" data-topic="generation" data-search="text-to-3d scene generation framework textual descriptions high-fidelity scenes vciba zuan gu tianhan gao huimin liu first author 2025">
+            <span class="paper-number">009</span>
+            <div class="paper-venue"><strong>VCIBA</strong><span>2025</span></div>
+            <div class="paper-main"><h3><a href="https://doi.org/10.1186/s42492-025-00210-0" target="_blank" rel="noopener">Text-to-3D Scene Generation Framework: Bridging Textual Descriptions to High-Fidelity 3D Scenes</a></h3><p><strong>Zuan Gu</strong> · Tianhan Gao · Huimin Liu <span>第一作者 / FIRST AUTHOR</span></p></div>
+            <div class="paper-topics"><span>TEXT-TO-3D</span><span>3DGS</span></div>
+            <a class="paper-arrow" href="https://doi.org/10.1186/s42492-025-00210-0" target="_blank" rel="noopener" aria-label="阅读 Text-to-3D Scene Generation Framework 论文">↗</a>
+          </article>
+
+          <article class="paper-row" data-topic="generation" data-search="research crowd behavior simulation methods relationships emotional evolution acm tomacs zuan gu first author 2026">
+            <span class="paper-number">010</span>
+            <div class="paper-venue"><strong>ACM TOMACS</strong><span>2026</span></div>
+            <div class="paper-main"><h3><a href="https://doi.org/10.1145/3787458" target="_blank" rel="noopener">Research of Crowd Behavior Simulation Methods Based on Relationships and Emotional Evolution</a></h3><p><strong>Zuan Gu</strong> et al. <span>第一作者 / FIRST AUTHOR</span></p></div>
+            <div class="paper-topics"><span>CROWD SIMULATION</span><span>BEHAVIOR</span></div>
+            <a class="paper-arrow" href="https://doi.org/10.1145/3787458" target="_blank" rel="noopener" aria-label="阅读人群行为仿真论文">↗</a>
+          </article>
+        </div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span>[ NO_MATCH_FOUND ]</span>
+          <p>试试 “PIGS”、“3DGS” 或清空筛选条件。</p>
+          <button type="button" id="reset-filters">RESET DATABASE</button>
+        </div>
+        <div class="database-footer"><span>END_OF_SELECTED_RECORDS</span><a href="https://dblp.org/pid/267/2149.html" target="_blank" rel="noopener">VIEW FULL DBLP INDEX ↗</a></div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <p class="section-index">04 / OPEN_CONNECTION</p>
+        <h2 id="contact-title">LET'S BUILD<br><span>NEW WORLDS.</span></h2>
+        <p class="contact-lead">欢迎就三维生成、稀疏视图重建、神经渲染、数字孪生与遥感感知交流合作。</p>
+        <div class="contact-actions">
+          <a class="contact-email" href="mailto:gza13942631677@outlook.com">gza13942631677@outlook.com <span aria-hidden="true">↗</span></a>
+          <button class="copy-button" id="copy-email" type="button" data-email="gza13942631677@outlook.com">[ COPY EMAIL ]</button>
+        </div>
+        <div class="contact-marquee" aria-hidden="true">HAVE AN IDEA? <span>RUN IT.</span> HAVE A QUESTION? <span>ASK IT.</span></div>
+      </div>
+    </section>
+  </main>
 
   <footer class="site-footer">
-    <p>&copy; <span id="year"></span> Zuan Gu 谷祖安</p>
-    <p class="footer-note">Last updated May 2026</p>
+    <div class="container">
+      <a class="brand" href="#top"><span class="brand-mark">ZG</span><span class="brand-copy">BACK_TO_TOP ↑</span></a>
+      <p>© <span id="year">2026</span> ZUAN GU. ALL RIGHTS RESERVED.</p>
+      <p>DESIGNED IN PIXELS · RENDERED WITH CURIOSITY</p>
+    </div>
   </footer>
 
+  <script src="js/voxel-scene.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
