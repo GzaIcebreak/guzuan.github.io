@@ -1121,7 +1121,7 @@ p {
 
 .stats-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   margin: clamp(72px, 8vw, 120px) 0 0;
   border-block: 1px solid var(--line);
 }
@@ -2207,12 +2207,21 @@ html.js [data-reveal].is-visible {
     grid-template-columns: 1fr 1fr;
   }
 
-  .stats-grid > div:nth-child(2) {
+  .stats-grid > div:nth-child(-n + 4) {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .stats-grid > div:nth-child(odd) {
+    border-right: 1px solid var(--line);
+  }
+
+  .stats-grid > div:nth-child(even) {
     border-right: 0;
   }
 
-  .stats-grid > div:nth-child(-n + 2) {
-    border-bottom: 1px solid var(--line);
+  .stats-grid > div:last-child {
+    grid-column: 1 / -1;
+    border-right: 0;
   }
 
   .stats-grid > div:first-child,
